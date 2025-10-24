@@ -1,11 +1,12 @@
-import CardPizzaList from "./CardPizzaList"
+import CardPizzaList from "../components/pizza/CardPizzaList"
 
 export default function Menu () {
   return (
     <>
-    <main className="menu">
-      <CardPizzaList/>
-    </main>
+      <main className="menu">
+         <h2>{'Our Menu'.toUpperCase()}</h2>
+        <CardPizzaList/>
+      </main>
     </>
   )
 }

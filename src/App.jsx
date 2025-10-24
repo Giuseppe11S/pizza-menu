@@ -1,6 +1,6 @@
 import Header from './components/Header'
 import Menu from './components/Main'
-import CardPizzaList from './components/CardPizzaList'
+import CardPizzaList from './components/pizza/CardPizzaList'
 import Footer from './components/Footer'
 import './App.css'
 
@@ -9,9 +9,9 @@ function App() {
 
   return (
     <>
-    <Header/>
-    <Menu/>
-    <Footer/>
+      <Header/>
+       <Menu/>
+      <Footer/>
     </>
   )
 }

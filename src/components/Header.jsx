@@ -3,7 +3,9 @@
 export default function Header (){
   return (
     <>
-    <h1>Fast React Pizza Co.</h1>
+      <header>
+        <h1 id="logo-main">Fast React Pizza Co.</h1>
+      </header>
     </>
   )
 }
